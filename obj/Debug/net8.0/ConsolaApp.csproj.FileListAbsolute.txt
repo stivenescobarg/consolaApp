@@ -1,0 +1,14 @@
+C:\SENA\TRIMESTRE_4\C#\ConsolaApp\bin\Debug\net8.0\ConsolaApp.exe
+C:\SENA\TRIMESTRE_4\C#\ConsolaApp\bin\Debug\net8.0\ConsolaApp.deps.json
+C:\SENA\TRIMESTRE_4\C#\ConsolaApp\bin\Debug\net8.0\ConsolaApp.runtimeconfig.json
+C:\SENA\TRIMESTRE_4\C#\ConsolaApp\bin\Debug\net8.0\ConsolaApp.dll
+C:\SENA\TRIMESTRE_4\C#\ConsolaApp\bin\Debug\net8.0\ConsolaApp.pdb
+C:\SENA\TRIMESTRE_4\C#\ConsolaApp\obj\Debug\net8.0\ConsolaApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\SENA\TRIMESTRE_4\C#\ConsolaApp\obj\Debug\net8.0\ConsolaApp.AssemblyInfoInputs.cache
+C:\SENA\TRIMESTRE_4\C#\ConsolaApp\obj\Debug\net8.0\ConsolaApp.AssemblyInfo.cs
+C:\SENA\TRIMESTRE_4\C#\ConsolaApp\obj\Debug\net8.0\ConsolaApp.csproj.CoreCompileInputs.cache
+C:\SENA\TRIMESTRE_4\C#\ConsolaApp\obj\Debug\net8.0\ConsolaApp.dll
+C:\SENA\TRIMESTRE_4\C#\ConsolaApp\obj\Debug\net8.0\refint\ConsolaApp.dll
+C:\SENA\TRIMESTRE_4\C#\ConsolaApp\obj\Debug\net8.0\ConsolaApp.pdb
+C:\SENA\TRIMESTRE_4\C#\ConsolaApp\obj\Debug\net8.0\ConsolaApp.genruntimeconfig.cache
+C:\SENA\TRIMESTRE_4\C#\ConsolaApp\obj\Debug\net8.0\ref\ConsolaApp.dll
